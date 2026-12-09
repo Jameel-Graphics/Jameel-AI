@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jameel-graphics.github.io/my-portfolio/sitemap.xml
